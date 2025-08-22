@@ -1,0 +1,22 @@
+artifact_path: file:///D:/Data%20from%20c%20drive%20every%20essential/Harshit1%20from%20c/amity/PROJECTS%20CODING/networksecurity/mlruns/0/models/m-e61b97f6586e46da919a067d35dd0e7b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.18
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+mlflow_version: 3.2.0
+model_id: m-e61b97f6586e46da919a067d35dd0e7b
+model_size_bytes: 27364768
+model_uuid: m-e61b97f6586e46da919a067d35dd0e7b
+prompts: null
+run_id: 3f09ccb135e54e49a67aa98234f98884
+utc_time_created: '2025-08-20 15:50:00.387754'

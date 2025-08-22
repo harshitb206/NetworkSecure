@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Data%20from%20c%20drive%20every%20essential/Harshit1%20from%20c/amity/PROJECTS%20CODING/networksecurity/mlruns/0/models/m-b13bc921b4d04082bfc7437ab7f126ac/artifacts
+creation_timestamp: 1755704990263
+experiment_id: '0'
+last_updated_timestamp: 1755704999671
+model_id: m-b13bc921b4d04082bfc7437ab7f126ac
+model_type: null
+name: model
+source_run_id: ece06ec4190846ffbfb40c9891473865
+status: 2
+status_message: null
