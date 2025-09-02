@@ -1,0 +1,6 @@
+[ 2025-09-02 15:43:59,629 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[ 2025-09-02 15:43:59,664 ] 107 dagshub - INFO - Accessing as harshitb206
+[ 2025-09-02 15:44:00,678 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/repos/harshitb206/NetworkSecure "HTTP/1.1 200 OK"
+[ 2025-09-02 15:44:01,744 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[ 2025-09-02 15:44:01,750 ] 107 dagshub - INFO - Initialized MLflow to track repo "harshitb206/NetworkSecure"
+[ 2025-09-02 15:44:01,751 ] 107 dagshub - INFO - Repository harshitb206/NetworkSecure initialized!
