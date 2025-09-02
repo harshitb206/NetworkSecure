@@ -1,3 +1,4 @@
+<img width="1536" height="1024" alt="ChatGPT Image Sep 2, 2025, 07_35_45 PM" src="https://github.com/user-attachments/assets/855ba828-3c36-4995-a8bd-0f7f3bfb192a" />
 
 # 🔒 ThreatHawk: Malware File Detection 🦅
 
